@@ -1,0 +1,14 @@
+a{
+    color: black;
+    text-decoration: none;  
+}
+
+.link-ativo{
+    color: #1836b2
+} 
+
+body {
+    font-family: Arial, Arial, Helvetica, sans-serif ;
+    background-color: #F9F9F9
+    color: black;
+}
